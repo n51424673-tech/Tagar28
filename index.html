@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rafia Zahin | Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e5f0e4, #f5f8ef, #d5e8d5);
+    color: #26382e;
+    line-height: 1.7;
+}
+
+/* Navigation */
+header {
+    background: #fffef9;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(24,63,50,.1);
+}
+
+header h2 {
+    color: #183f32;
+    letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #28634b;
+    margin-left: 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #719b7e;
+}
+
+/* Home */
+.home {
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 8%;
+    background: linear-gradient(120deg,#f9fff7,#dcecdf,#c7dfc6);
+}
+
+.home-content {
+    max-width: 550px;
+}
+
+.home-content h3 {
+    color: #568365;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    color: #183f32;
+    margin: 15px 0;
+}
+
+.home-content p {
+    color: #68796e;
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.details {
+    display: inline-block;
+    background: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    margin: 5px;
+    color: #28634b;
+    font-weight: bold;
+}
+
+.profile-pic {
+    width: 290px;
+    height: 330px;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 48% 48% 35% 35%;
+    border: 9px solid white;
+    box-shadow: 0 15px 35px rgba(24,63,50,.2);
+}
+
+.button {
+    display: inline-block;
+    background: #28634b;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background: #183f32;
+}
+
+/* General Sections */
+section:not(.home) {
+    padding: 65px 10%;
+}
+
+.section-title {
+    text-align: center;
+    color: #183f32;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.content-box {
+    background: #fffef9;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(24,63,50,.08);
+    max-width: 950px;
+    margin: auto;
+}
+
+.content-box p {
+    color: #68796e;
+    font-size: 17px;
+}
+
+/* Education */
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.education-card {
+    background: #edf5eb;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #dce8dc;
+}
+
+.education-card h3 {
+    color: #28634b;
+    margin-bottom: 10px;
+}
+
+/* Hobbies */
+.hobby-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.hobby-card {
+    background: #edf5eb;
+    padding: 20px 28px;
+    border-radius: 15px;
+    color: #28634b;
+    font-weight: bold;
+    text-align: center;
+    min-width: 125px;
+}
+
+.hobby-card span {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+/* Thank You */
+.thank-you {
+    text-align: center;
+    background: linear-gradient(120deg,#194a38,#568365);
+    color: white;
+    padding: 55px 20px;
+}
+
+.thank-you h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #183f32;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width:768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .home-content h1 {
+        font-size: 40px;
+    }
+
+    .education-container {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-pic {
+        width: 220px;
+        height: 260px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<header>
+    <h2>RAFIA ZAHIN</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#hobbies">Hobbies</a>
+    </nav>
+</header>
+
+<!-- Home Section -->
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <h3>WELCOME TO MY PORTFOLIO</h3>
+
+        <h1>Rafia Zahin</h1>
+
+        <p>
+            Curious mind. Creative spirit.
+            Lifelong learner.
+        </p>
+
+        <span class="details">Class 11</span>
+        <span class="details">Roll No. 310</span>
+
+        <br>
+
+        <a href="#about" class="button">
+            Get to Know Me
+        </a>
+
+    </div>
+
+    <div>
+        <img
+            src="data:image/jpeg;base64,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"
+            alt="Rafia Zahin"
+            class="profile-pic">
+    </div>
+
+</section>
+
+<!-- About Me -->
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="content-box">
+        <p>
+            I am a curious and enthusiastic individual
+            who enjoys learning new things and exploring
+            different fields. I believe in personal growth,
+            creativity, and making the most of every
+            opportunity.
+        </p>
+    </div>
+
+</section>
+
+<!-- Education -->
+<section id="education">
+
+    <h2 class="section-title">My Education</h2>
+
+    <div class="content-box">
+
+        <p>
+            I am currently studying at Rajshahi
+            Cantonment Public School & College,
+            where I continue to develop my knowledge
+            and abilities.
+        </p>
+
+        <div class="education-container">
+
+            <div class="education-card">
+                <h3>My Institution</h3>
+                <p>Rajshahi Cantonment Public School & College</p>
+            </div>
+
+            <div class="education-card">
+                <h3>My Class</h3>
+                <p>Class 11</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Academic Interests</h3>
+                <p>Biology, Physics and English</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Hobbies -->
+<section id="hobbies">
+
+    <h2 class="section-title">My Hobbies & Interests</h2>
+
+    <div class="content-box">
+
+        <p>
+            In my free time, I enjoy activities that
+            inspire my creativity and help me discover
+            new ideas.
+        </p>
+
+        <div class="hobby-container">
+
+            <div class="hobby-card">
+                <span>📚</span>Reading
+            </div>
+
+            <div class="hobby-card">
+                <span>✍️</span>Writing
+            </div>
+
+            <div class="hobby-card">
+                <span>🎨</span>Drawing
+            </div>
+
+            <div class="hobby-card">
+                <span>🛍️</span>Shopping
+            </div>
+
+            <div class="hobby-card">
+                <span>💡</span>New Ideas
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Thank You -->
+<section class="thank-you">
+
+    <h2>Thank You!</h2>
+
+    <p>
+        Thank you for visiting my personal portfolio!
+    </p>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Rafia Zahin | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
